@@ -14,7 +14,7 @@ const App = () => {
     axios.get(api).then((data) => {
       setData(data?.data?.Search);
     });
-  }, []);
+  }, [api]);
   //handleInput
   const handleName = (e) => {
     setName(e.target.value);
